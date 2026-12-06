@@ -86,7 +86,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/fa6-solid/sitemap.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> visual-architecture
+### <a href="https://github.com/endlessYoung/visual-architecture"><img src="./assets/thumbs/visual-architecture.png" align="right" width="112" height="70" alt="visual-architecture preview"/></a><img src="https://api.iconify.design/fa6-solid/sitemap.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> visual-architecture
 <a href="https://github.com/endlessYoung/visual-architecture"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
 &nbsp;
 <a href="https://github.com/endlessYoung/visual-architecture/stargazers"><img src="https://img.shields.io/github/stars/endlessYoung/visual-architecture?style=flat&color=7C3AED&labelColor=1e1b2e" alt="Stars"/></a>
@@ -98,7 +98,7 @@ AI Skill that turns technical descriptions into verifiable **HTML + SVG** archit
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/fa6-solid/pen-nib.svg?color=%23F73CA9&width=18" width="18" height="18" alt=""/> Endlessyoung's Blog
+### <a href="https://endlessyoung.github.io/Blog_/"><img src="./assets/thumbs/blog.png" align="right" width="112" height="70" alt="Endlessyoung's Blog preview"/></a><img src="https://api.iconify.design/fa6-solid/pen-nib.svg?color=%23F73CA9&width=18" width="18" height="18" alt=""/> Endlessyoung's Blog
 <a href="https://endlessyoung.github.io/Blog_/"><img src="https://api.iconify.design/fa6-solid/book-open.svg?color=%23F73CA9&width=16" width="16" height="16" alt=""/> Read blog</a>
 &nbsp;
 <a href="https://github.com/endlessYoung/Blog_"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
@@ -114,7 +114,7 @@ Personal notes on **Android Framework**, Compose, Kotlin, Java, and AI Agents. B
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/fa6-solid/swatchbook.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> clash-verge-themes
+### <a href="https://github.com/endlessYoung/clash-verge-themes"><img src="./assets/thumbs/clash-verge-themes.png" align="right" width="112" height="70" alt="clash-verge-themes preview"/></a><img src="https://api.iconify.design/fa6-solid/swatchbook.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> clash-verge-themes
 <a href="https://github.com/endlessYoung/clash-verge-themes"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
 &nbsp;
 <a href="https://github.com/endlessYoung/clash-verge-themes/stargazers"><img src="https://img.shields.io/github/stars/endlessYoung/clash-verge-themes?style=flat&color=7C3AED&labelColor=1e1b2e" alt="Stars"/></a>
@@ -126,7 +126,7 @@ CSS theme packs for **Clash Verge Rev** — SDD-inspired, `@import`-ready stylin
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/fa6-solid/wand-magic-sparkles.svg?color=%23F73CA9&width=18" width="18" height="18" alt=""/> gemini-frontend-design-pro
+### <a href="https://github.com/endlessYoung/gemini-frontend-design-pro"><img src="./assets/thumbs/gemini-frontend-design-pro.png" align="right" width="112" height="70" alt="gemini-frontend-design-pro preview"/></a><img src="https://api.iconify.design/fa6-solid/wand-magic-sparkles.svg?color=%23F73CA9&width=18" width="18" height="18" alt=""/> gemini-frontend-design-pro
 <a href="https://github.com/endlessYoung/gemini-frontend-design-pro"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
 &nbsp;
 <a href="https://github.com/endlessYoung/gemini-frontend-design-pro/stargazers"><img src="https://img.shields.io/github/stars/endlessYoung/gemini-frontend-design-pro?style=flat&color=7C3AED&labelColor=1e1b2e" alt="Stars"/></a>
@@ -140,7 +140,7 @@ Grill-me-driven, **FRONTEND-SPEC-gated** frontend design Agent Skill with surfac
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/fa6-solid/robot.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> troupe
+### <a href="https://github.com/endlessYoung/troupe"><img src="./assets/thumbs/troupe.png" align="right" width="112" height="70" alt="troupe preview"/></a><img src="https://api.iconify.design/fa6-solid/robot.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> troupe
 <a href="https://github.com/endlessYoung/troupe"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
 &nbsp;
 <a href="https://github.com/endlessYoung/troupe/stargazers"><img src="https://img.shields.io/github/stars/endlessYoung/troupe?style=flat&color=7C3AED&labelColor=1e1b2e" alt="Stars"/></a>
@@ -152,7 +152,7 @@ Your **AI engineering troupe** — a real-time mission-control dashboard that ma
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/fa6-solid/table-cells-large.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> quilt
+### <a href="https://github.com/endlessYoung/quilt"><img src="./assets/thumbs/quilt.png" align="right" width="112" height="70" alt="quilt preview"/></a><img src="https://api.iconify.design/fa6-solid/table-cells-large.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> quilt
 <a href="https://github.com/endlessYoung/quilt"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
 &nbsp;
 <a href="https://github.com/endlessYoung/quilt/stargazers"><img src="https://img.shields.io/github/stars/endlessYoung/quilt?style=flat&color=7C3AED&labelColor=1e1b2e" alt="Stars"/></a>

@@ -89,7 +89,7 @@
 ### <img src="https://api.iconify.design/fa6-solid/sitemap.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> visual-architecture
 <a href="https://github.com/endlessYoung/visual-architecture"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
 &nbsp;
-<img src="https://api.iconify.design/fa6-solid/star.svg?color=%23FBBF24&width=14" width="14" height="14" alt=""/> [stars](https://github.com/endlessYoung/visual-architecture/stargazers)
+<a href="https://github.com/endlessYoung/visual-architecture/stargazers"><img src="https://img.shields.io/github/stars/endlessYoung/visual-architecture?style=flat&color=7C3AED&labelColor=1e1b2e" alt="Stars"/></a>
 
 AI Skill that turns technical descriptions into verifiable **HTML + SVG** architecture diagrams — interview-style grilling, design systems, PNG export.
 
@@ -102,6 +102,8 @@ AI Skill that turns technical descriptions into verifiable **HTML + SVG** archit
 <a href="https://endlessyoung.github.io/Blog_/"><img src="https://api.iconify.design/fa6-solid/book-open.svg?color=%23F73CA9&width=16" width="16" height="16" alt=""/> Read blog</a>
 &nbsp;
 <a href="https://github.com/endlessYoung/Blog_"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
+&nbsp;
+<a href="https://github.com/endlessYoung/Blog_/stargazers"><img src="https://img.shields.io/github/stars/endlessYoung/Blog_?style=flat&color=7C3AED&labelColor=1e1b2e" alt="Stars"/></a>
 
 Personal notes on **Android Framework**, Compose, Kotlin, Java, and AI Agents. Built with VitePress, continuously updated.
 
@@ -112,44 +114,52 @@ Personal notes on **Android Framework**, Compose, Kotlin, Java, and AI Agents. B
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/fa6-solid/file-lines.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> FluxMD
-<a href="https://github.com/endlessYoung/flux-md-editor"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
+### <img src="https://api.iconify.design/fa6-solid/swatchbook.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> clash-verge-themes
+<a href="https://github.com/endlessYoung/clash-verge-themes"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
+&nbsp;
+<a href="https://github.com/endlessYoung/clash-verge-themes/stargazers"><img src="https://img.shields.io/github/stars/endlessYoung/clash-verge-themes?style=flat&color=7C3AED&labelColor=1e1b2e" alt="Stars"/></a>
 
-Universal, high-performance **Markdown editor core** for React and Vue — one engine, two ecosystems.
+CSS theme packs for **Clash Verge Rev** — SDD-inspired, `@import`-ready styling.
 
-**Tech:** `TypeScript` `React` `Vue` `Markdown`
+**Tech:** `CSS` `Clash Verge Rev` `Themes`
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/fa6-solid/palette.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> img2points
-<a href="https://github.com/endlessYoung/img2points"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
+### <img src="https://api.iconify.design/fa6-solid/wand-magic-sparkles.svg?color=%23F73CA9&width=18" width="18" height="18" alt=""/> gemini-frontend-design-pro
+<a href="https://github.com/endlessYoung/gemini-frontend-design-pro"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
+&nbsp;
+<a href="https://github.com/endlessYoung/gemini-frontend-design-pro/stargazers"><img src="https://img.shields.io/github/stars/endlessYoung/gemini-frontend-design-pro?style=flat&color=7C3AED&labelColor=1e1b2e" alt="Stars"/></a>
 
-Turn a photo into deterministic **pointillism / bead-art** as SVG and PNG.
+Grill-me-driven, **FRONTEND-SPEC-gated** frontend design Agent Skill with surface/geometry locks and scroll-driven 3D motion choreography.
 
-**Tech:** `TypeScript` `SVG` `Image Processing`
+**Tech:** `AI Skill` `Frontend Design` `3D Motion` `Design Systems`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/fa6-solid/font.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> OmniType
-<a href="https://github.com/endlessYoung/OmniType"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
+### <img src="https://api.iconify.design/fa6-solid/robot.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> troupe
+<a href="https://github.com/endlessYoung/troupe"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
+&nbsp;
+<a href="https://github.com/endlessYoung/troupe/stargazers"><img src="https://img.shields.io/github/stars/endlessYoung/troupe?style=flat&color=7C3AED&labelColor=1e1b2e" alt="Stars"/></a>
 
-Cross-platform **Markdown typesetting** — give every draft a consistent, professional look.
+Your **AI engineering troupe** — a real-time mission-control dashboard that makes every agent's work visible. Drop-in config, any team.
 
-**Tech:** `JavaScript` `Markdown` `Typography`
+**Tech:** `TypeScript` `AI Agents` `Dashboard` `Orchestration`
 
 </td>
 <td width="50%" valign="top">
 
-### <img src="https://api.iconify.design/fa6-solid/wallet.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> MySavings
-<a href="https://github.com/endlessYoung/MySavings"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
+### <img src="https://api.iconify.design/fa6-solid/table-cells-large.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> quilt
+<a href="https://github.com/endlessYoung/quilt"><img src="https://api.iconify.design/fa6-brands/github.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View repo</a>
+&nbsp;
+<a href="https://github.com/endlessYoung/quilt/stargazers"><img src="https://img.shields.io/github/stars/endlessYoung/quilt?style=flat&color=7C3AED&labelColor=1e1b2e" alt="Stars"/></a>
 
-Personal savings tracker on **Android / Kotlin**.
+AI Skill: Grill-me interview to vertical **knowledge poster HTML** (Quilt / 织页) with PNG export.
 
-**Tech:** `Kotlin` `Android` `Jetpack`
+**Tech:** `HTML` `AI Skill` `Visual Design` `PNG Export`
 
 </td>
 </tr>
@@ -159,7 +169,7 @@ Personal savings tracker on **Android / Kotlin**.
 ### <img src="https://api.iconify.design/fa6-solid/layer-group.svg?color=%23C084FC&width=18" width="18" height="18" alt=""/> More
 <a href="https://github.com/endlessYoung?tab=repositories"><img src="https://api.iconify.design/fa6-solid/code.svg?color=%23C084FC&width=16" width="16" height="16" alt=""/> View all repos</a>
 
-Also shipping **InjectAI**, **visual-roadmap**, **quilt**, and Clash Verge theme packs.
+Also shipping **visual-roadmap**, **InjectAI**, **img2points**, **FluxMD**, **OmniType**, and **MySavings**.
 
 **Areas:** `Android` `AI Skills` `Editors` `Visualization`
 
